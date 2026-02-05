@@ -1,0 +1,63 @@
+
+================================================================================
+                    OLIST E-COMMERCE ANALYSIS - KEY INSIGHTS
+================================================================================
+
+[BUSINESS OVERVIEW]
+--------------------
+• Total Revenue: R$ 19,881,945.07
+• Total Orders: 96,478
+• Unique Customers: 96,478
+• Active Sellers: 2,970
+• Average Order Value: R$ 159.86
+• Customer Satisfaction: 4.08/5 stars
+
+[GROWTH INSIGHTS]
+------------------
+• Strong revenue growth observed from 2017 to 2018
+• Peak sales months: November (Black Friday effect) and March
+• São Paulo (SP) dominates with ~40% of all orders
+• Credit card is the dominant payment method (>70%)
+
+[DELIVERY PERFORMANCE]
+-----------------------
+• Average Delivery Time: 12.0 days
+• On-Time Delivery Rate: 92.1%
+• Southern states have faster delivery (closer to distribution centers)
+• Delivery delays correlate with lower review scores
+
+[CUSTOMER SATISFACTION]
+------------------------
+• 76.8% of reviews are 4-5 stars
+• Late deliveries strongly impact negative reviews
+• Electronics and furniture have higher satisfaction rates
+• Freight costs don't significantly impact satisfaction
+
+[STRATEGIC RECOMMENDATIONS]
+----------------------------
+1. LOGISTICS OPTIMIZATION
+   - Focus on reducing delivery times in Northern regions
+   - Consider additional distribution centers in underserved areas
+   - Implement predictive delivery date algorithms
+
+2. SELLER QUALITY PROGRAM
+   - Create incentives for high-performing sellers
+   - Implement training for low-rated sellers
+   - Consider removing consistently poor performers
+
+3. CUSTOMER RETENTION
+   - Only ~3% of customers are repeat buyers - opportunity for improvement
+   - Implement loyalty program targeting high-value customers
+   - Email marketing for "At Risk" and "Lost" segments from RFM analysis
+
+4. PRODUCT STRATEGY
+   - Expand top-performing categories (health_beauty, watches_gifts)
+   - Review and potentially delist consistently poor-rated products
+   - Bundle complementary products to increase AOV
+
+5. PAYMENT OPTIMIZATION
+   - Offer installment promotions for high-value items
+   - Consider expanding voucher/gift card options
+   - A/B test checkout flow optimization
+
+================================================================================
